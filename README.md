@@ -10,9 +10,9 @@ The CDX-2 is a 16 KB MSX cartridge ROM mapped into page 1 (4000h–7FFFh). It ad
 Disk BASIC and the standard MSX disk-BIOS hooks (DSKIO, DSKCHG, GETDPB, CHOICE,
 DSKFMT, DRVOFF) on top of a WD179x floppy controller, and boots MSX-DOS.
 
-| File       | Size (B) | org   | ROM                          |
-|------------|----------|-------|------------------------------|
-| `cdx2.asm` | 16384    | 4000h | Microsol CDX-2 cartridge ROM |
+| File       | MD5                                | ROM                          |
+|------------|------------------------------------|------------------------------|
+| `cdx2.asm` | `6b29d76005d573cf7bf7cf04500cff9b` | Microsol CDX-2 cartridge ROM |
 
 ## What's in here
 

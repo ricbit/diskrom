@@ -1,4 +1,4 @@
-; Microsol CDX-2 Disk Interface (MSX, Microsol, 1980s)
+; Microsol CDX-2 Disk Interface (MSX, Microsol, 1986)
 ; Disassembled by Ricardo Bittencourt (bluepenguin@gmail.com)
 ; Last update at 2026-07-18
 ;
