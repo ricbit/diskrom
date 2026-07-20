@@ -9,8 +9,8 @@ Compile using [sjasmplus](https://github.com/z00m128/sjasmplus).
 - The DiskROM is a 16 KB MSX cartridge ROM mapped into page 1 (4000h–7FFFh). It adds
 Disk BASIC, usually on top of a WD179x floppy controller, and boots MSX-DOS.
 
-- The DiskROM has two separate blocks. BDOS+BASIC (4000h-xxxx) and the hardware
-driver (xxxx-7FFFh). The first block is mostly the same in all cartridges,
+- The DiskROM has two separate blocks. BDOS+BASIC (4000h-7494h) and the hardware
+driver (7495h-7FFFh). The first block is mostly the same in all cartridges,
 while the second block changes depending on the implementation (port-based,
 memory-based, different implementations depending on the vendor).
 
