@@ -1,6 +1,6 @@
-# Microsol CDX-2 Disk Interface
+# MSX DiskROM Interface
 
-Complete disassembly of the Microsol CDX-2 MSX floppy-disk interface ROM.
+Complete disassembly of various MSX floppy-disk interface ROMs.
 
 Compile using [sjasmplus](https://github.com/z00m128/sjasmplus).
 
